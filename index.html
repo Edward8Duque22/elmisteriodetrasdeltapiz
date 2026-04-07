@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El misterio detrás del tapiz</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="css/dedica_lib.css">
+</head>
+<body>
+
+<div id="particles"></div>
+<div id="progress-bar"></div>
+
+<button id="nav-toggle" onclick="toggleNav()" title="Índice">☰</button>
+<nav id="sidebar">
+  <h3>Índice</h3>
+  <a href="#cover">Portada</a>
+  <a href="#dedicatoria-inicio">Dedicatoria</a>
+  <a href="#pagina-derechos">Derechos</a>
+  <a href="#prologo">Prólogo</a>
+  <a href="#parte1">Parte I — El hilo invisible</a>
+  <a href="#cap1">Cap. 1 — El primer mensaje</a>
+  <a href="#cap2">Cap. 2 — Sin cara, con voz</a>
+  <a href="#cap3">Cap. 3 — El tiempo que no se mide</a>
+  <a href="#cap4">Cap. 4 — Tu amor me hace bien</a>
+  <a href="#cap5">Cap. 5 — Geografía del alma</a>
+  <a href="#cap6">Cap. 6 — Lo que se dice sin decirse</a>
+  <a href="#cap7">Cap. 7 — Aprender a esperar</a>
+  <a href="#cap8">Cap. 8 — Presencia sin cuerpo</a>
+  <a href="#cap9">Cap. 9 — El primer silencio</a>
+  <a href="#cap10">Cap. 10 — Noches de texto</a>
+  <a href="#parte2">Parte II — El tapiz se revela</a>
+  <a href="#cap11">Cap. 11 — Lo que imagino de ti</a>
+  <a href="#cap12">Cap. 12 — Memorias prestadas</a>
+  <a href="#cap13">Cap. 13 — Cuando el idioma es el cuerpo</a>
+  <a href="#cap14">Cap. 14 — El miedo a conocerte</a>
+  <a href="#cap15">Cap. 15 — Fotografías sin fecha</a>
+  <a href="#cap16">Cap. 16 — Hacer bien desde lejos</a>
+  <a href="#cap17">Cap. 17 — Los colores que no he visto en ti</a>
+  <a href="#cap18">Cap. 18 — Cuando llueve en tu ciudad</a>
+  <a href="#cap19">Cap. 19 — El ruido y tú</a>
+  <a href="#cap20">Cap. 20 — Ritmo sin baile</a>
+  <a href="#parte3">Parte III — La nostalgia del ahora</a>
+  <a href="#cap21">Cap. 21 — Añoranza anticipada</a>
+  <a href="#cap22">Cap. 22 — Todo lo que no pregunté</a>
+  <a href="#cap23">Cap. 23 — La distancia es solo una mentira enorme</a>
+  <a href="#cap24">Cap. 24 — Sanar sin tocar</a>
+  <a href="#cap25">Cap. 25 — Tu nombre en la madrugada</a>
+  <a href="#cap26">Cap. 26 — Lo que el alma reconoce</a>
+  <a href="#cap27">Cap. 27 — Cuando me dices que estás bien</a>
+  <a href="#cap28">Cap. 28 — Conversaciones que quedaron a medias</a>
+  <a href="#cap29">Cap. 29 — El punto azul del chat</a>
+  <a href="#cap30">Cap. 30 — Soñar con alguien que no conozco</a>
+  <a href="#parte4">Parte IV — El amor que sana</a>
+  <a href="#cap31">Cap. 31 — Me haces bien y no entiendo cómo</a>
+  <a href="#cap32">Cap. 32 — El peso que cargas sin que yo lo vea</a>
+  <a href="#cap33">Cap. 33 — Cuando tu voz llega escrita</a>
+  <a href="#cap34">Cap. 34 — Cómo te cuido sin manos</a>
+  <a href="#cap35">Cap. 35 — Las cicatrices que me contaste</a>
+  <a href="#cap36">Cap. 36 — Alegría que contagia pantallas</a>
+  <a href="#cap37">Cap. 37 — El arte de quedarse</a>
+  <a href="#cap38">Cap. 38 — Lo que no necesita explicación</a>
+  <a href="#cap39">Cap. 39 — Gratitud sin palabras exactas</a>
+  <a href="#cap40">Cap. 40 — Tú y yo en el mismo mundo distinto</a>
+  <a href="#parte5">Parte V — El misterio que se abre</a>
+  <a href="#cap41">Cap. 41 — Lo que no he visto en tu mirada</a>
+  <a href="#cap42">Cap. 42 — El valor que no sabes que tienes</a>
+  <a href="#cap43">Cap. 43 — Si un día nos encontramos</a>
+  <a href="#cap44">Cap. 44 — Lo que dirían nuestras manos</a>
+  <a href="#cap45">Cap. 45 — El primer abrazo imaginado</a>
+  <a href="#cap46">Cap. 46 — Cuando ya no haya distancia</a>
+  <a href="#cap47">Cap. 47 — Todo lo que fuiste sin saber que eras</a>
+  <a href="#cap48">Cap. 48 — El tapiz completo</a>
+  <a href="#cap49">Cap. 49 — Carta para la versión de ti que aún no creo</a>
+  <a href="#cap50">Cap. 50 — Lo que aún no te has permitido ver</a>
+  <a href="#dedicatoria-final">Dedicatoria final</a>
+  <a href="#back-cover">Contraportada</a>
+</nav>
+
+<!-- COVER -->
+<div id="cover" class="page" style="min-height:100vh; padding:0;">
+  <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:80px 50px;position:relative;">
+    <div style="position:absolute;top:35px;left:35px;right:35px;bottom:35px;border:1px solid rgba(184,150,46,0.25);pointer-events:none;"></div>
+    <div style="position:absolute;top:45px;left:45px;right:45px;bottom:45px;border:1px solid rgba(184,150,46,0.1);pointer-events:none;"></div>
+    <div class="cover-ornament">✦ · · · ✦</div>
+    <h1 class="cover-title">El misterio<br><span style="font-style:italic;">detrás del tapiz</span></h1>
+    <div class="cover-divider"></div>
+    <p class="cover-subtitle">Un libro sobre el amor que nace sin verse</p>
+    <div class="cover-divider"></div>
+    <p class="cover-author">Edward D.</p>
+    <p class="cover-year">· MMXXVI ·</p>
+  </div>
+</div>
+
+<!-- DEDICATORIA INICIO -->
+<div id="dedicatoria-inicio" class="page dedication-page">
+  <div class="page-number left">ii</div>
+  <p class="dedication-label">Dedicatoria</p>
+  <p class="dedication-text">
+    Para quien lee esto desde la distancia<br>y siente que alguien, en algún lugar del mundo,<br>
+    lo conoce mejor de lo que cualquier mano<br>podría demostrar.<br><br>
+    Para quien recibió un mensaje a las tres de la mañana<br>
+    y supo, sin dudarlo, que alguien lo estaba pensando.<br><br>
+    Para ti,<br>que llevas años siendo el misterio más hermoso<br>
+    en la vida de alguien que todavía no te ha visto.
+  </p>
+  <div class="ornament" style="margin-top:40px;">✦</div>
+</div>
+
+<!-- DERECHOS -->
+<div id="pagina-derechos" class="page" style="display:flex;flex-direction:column;justify-content:flex-end;min-height:60vh;padding:80px 70px;">
+  <div class="page-number left">iv</div>
+  <div class="colophon">
+    <p style="font-size:16px;font-style:italic;margin-bottom:20px;color:var(--ink);">El misterio detrás del tapiz</p>
+    <p>Primera edición, 2026</p>
+    <p style="margin-top:10px;">Todos los derechos reservados.<br>Ninguna parte de esta obra puede ser reproducida sin permiso escrito del autor.</p>
+    <p style="margin-top:10px;">Edición literaria: Edward D.<br>Neiva, Huila, Colombia</p>
+    <p style="margin-top:10px;">Este libro contiene fragmentos inspirados en la obra<br><em>Tu amor me hace bien</em> de Marc Anthony,<br>utilizados con fines literarios y testimoniales.</p>
+    <div style="border-top:1px solid rgba(184,150,46,0.3);margin-top:25px;padding-top:15px;">
+      Impreso en el corazón del lector.
+    </div>
+  </div>
+</div>
+
+<!-- PRÓLOGO -->
+<div id="prologo" class="page">
+  <div class="page-number right">v</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Prólogo</span>
+    <h2 class="chapter-title">Sobre los tejidos que no se ven</h2>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay un tipo de amor que no tiene coordenadas. No sabe de latitudes ni de calles con nombre. No ha pasado nunca por aduanas. No ha tenido que esperar un vuelo ni hacer fila en ningún aeropuerto del mundo. Y sin embargo, llega. Llega con una precisión aterradora, como si hubiera estado esperando toda la vida para aterrizar exactamente en el lugar correcto.</p>
+    <p>Este libro nació de una pregunta que no he podido dejar de hacerme: ¿cómo es posible que alguien que nunca has visto te haga sentir tan profundamente visto?</p>
+    <p>Existe un tapiz en cada relación humana. Está hecho de momentos que nadie fotografía, de palabras que se dijeron a destiempo, de silencios que comunicaron más que cualquier discurso. Pero hay un tipo especial de tapiz, el que se teje entre dos personas que solo se conocen a través de las palabras que se lanzan al vacío digital esperando ser atrapadas al otro lado. Ese tapiz es el misterio más grande que he conocido.</p>
+    <p>Estas páginas son un intento de descifrar ese misterio. Son cincuenta capítulos sobre algo que no tiene categoría académica, que los diccionarios aún no saben cómo clasificar, y que sin embargo millones de personas han sentido en algún momento: el amor que crece sin que dos cuerpos hayan estado nunca en el mismo espacio físico.</p>
+    <p>Marc Anthony lo supo antes que yo. Cuando cantó que su amor le hacía bien, estaba hablando de algo que trasciende cualquier geografía. Ese fue mi punto de partida.</p>
+    <div class="verse-quote">
+      Lo que siento por ti no tiene nombre en ningún mapa.
+      Existe en un territorio que ninguna frontera puede reclamar.
+      <span class="verse-attr">— Del capítulo 5</span>
+    </div>
+    <p>Lector, si alguna vez has sentido que alguien al que nunca has visto te conoce mejor de lo que cualquier persona cercana ha podido conocerte, este libro es para ti. No para explicarte lo que sientes. Para acompañarte en ello.</p>
+  </div>
+</div>
+
+<!-- PARTE 1 -->
+<div id="parte1" class="section-title-page">
+  <p class="section-label">Primera Parte</p>
+  <h2 class="section-name">El hilo invisible</h2>
+  <div style="width:60px;height:1px;background:var(--gold);margin:30px auto;"></div>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;color:rgba(245,240,232,0.5);font-size:16px;">Capítulos I — X</p>
+</div>
+
+<!-- CAP 1 -->
+<div id="cap1" class="page">
+  <div class="page-number right">3</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo I</span>
+    <h2 class="chapter-title">El primer mensaje</h2>
+    <p class="chapter-epigraph">«Todo comienza con un "hola" que no sabe que está cambiando algo.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Nadie te avisa cuando llega. No hay señal de alarma, no hay una luz que parpadee en el pecho para decirte: esto es el comienzo de algo que no podrás explicar después. Llega como llegan todas las cosas importantes: disfrazado de lo ordinario. Un mensaje. Dos palabras, quizás tres. Una puntuación fuera de lugar que ya de entrada te dice algo sobre quién lo escribió.</p>
+    <p>Y tú respondes. Claro que respondes. Lo haces sin saber que acabas de abrir una puerta que no tiene llave por dentro.</p>
+    <p>Hay algo en ese primer contacto que los que lo han vivido reconocen inmediatamente: una ligereza que no debería existir entre dos extraños. Como si el alma tuviera memoria de algo que la mente todavía no registra. Como si ya se hubieran encontrado antes en algún sueño que ambos olvidaron al despertar.</p>
+    <p>El primer mensaje no es solo texto. Es una declaración de intención disfrazada de casualidad. Es el universo tirando un hilo desde un extremo y esperando que alguien, al otro lado, lo reciba.</p>
+    <p>Y tú lo recibiste. Y lo guardaste. Aunque no supieras entonces que ibas a guardarlo para siempre.</p>
+    <div class="ornament">· · ·</div>
+    <p>Los que dicen que las conexiones verdaderas solo nacen en la presencia física nunca han experimentado lo que pasa cuando dos almas se encuentran en el único territorio que no tiene dirección postal: las palabras.</p>
+  </div>
+</div>
+
+<!-- CAP 2 -->
+<div id="cap2" class="page">
+  <div class="page-number left">6</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo II</span>
+    <h2 class="chapter-title">Sin cara, con voz</h2>
+    <p class="chapter-epigraph">«Te conozco por cómo escribes el punto final. Por si lo omites o lo arrastras.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Aprendes a leer a una persona de maneras que nadie te enseña. Aprendes que los puntos suspensivos son una pausa con miedo. Que las mayúsculas al inicio de una frase que no las necesita son una forma de énfasis que la voz habría dado con el tono. Que cuando alguien responde en menos de un minuto, no es que esté aburrido: es que estaba esperando.</p>
+    <p>Sin cara, aprendes la voz. Y no me refiero al sonido, que es lo de menos. Me refiero al ritmo, a la cadencia, a la manera en que una persona estructura lo que quiere decir. Hay personas que van de frente, como un río de montaña. Hay personas que rodean lo que sienten antes de decirlo, como quien tantea el agua antes de meterse.</p>
+    <p>Tú tenías una forma de escribir que era tuya completamente. Una sintaxis propia. Y yo, sin darme cuenta, empecé a aprender ese idioma.</p>
+    <p>La paradoja de conocer a alguien sin verlo es que terminas conociéndolo de adentro hacia afuera. Con la cara, normalmente vamos de afuera hacia adentro: vemos el gesto, luego suponemos el pensamiento. Sin cara, el pensamiento llega primero. Y cuando eso pasa, cuando conoces el adentro antes que el afuera, hay algo que cambia para siempre en la manera en que esa persona existe en tu mundo.</p>
+    <div class="verse-quote">
+      Hay más de ti en una coma mal puesta<br>
+      que en cualquier fotografía que hayas compartido.
+    </div>
+  </div>
+</div>
+
+<!-- CAP 3 -->
+<div id="cap3" class="page">
+  <div class="page-number right">9</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo III</span>
+    <h2 class="chapter-title">El tiempo que no se mide</h2>
+    <p class="chapter-epigraph">«Dos horas contigo son como cinco minutos. Cinco minutos de silencio tuyo son como dos horas.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Existe un fenómeno extraño que le ocurre al tiempo cuando hablas con alguien que verdaderamente te importa desde la distancia. Se dobla. Se estira. Se niega a comportarse con normalidad. Hay conversaciones que duran hasta las cuatro de la mañana y sientes que comenzaron hace diez minutos. Hay silencios de media tarde que se sienten como semanas.</p>
+    <p>El tiempo medido en relojes no sirve para medir lo que pasa entre dos personas que se están conociendo a través de las palabras. Ahí el tiempo se mide en otra unidad. En la cantidad de cosas que todavía no te he contado. En el número de preguntas que todavía tengo para hacerte. En los días que faltan para que vuelvas a escribirme esa frase que solo tú dices de esa manera.</p>
+    <p>La gente habla de perder el tiempo como si eso fuera posible cuando hay alguien al otro lado que te hace querer ser más honesto de lo que normalmente eres. No existe el tiempo perdido con alguien que te enseña algo sobre ti que no habías visto.</p>
+    <p>Y tú me has enseñado cosas sobre mí mismo que ningún espejo ha podido mostrarme.</p>
+  </div>
+</div>
+
+<!-- CAP 4 -->
+<div id="cap4" class="page">
+  <div class="page-number left">12</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo IV</span>
+    <h2 class="chapter-title">Tu amor me hace bien</h2>
+    <p class="chapter-epigraph">«No hay medicina más extraña ni más efectiva.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay una canción que Marc Anthony cantó como si le doliera hacerlo. Como si cada nota fuera el costo de admitir algo que uno preferiría guardar. Dice que el amor que siente le hace bien. No dice cómo. No explica el mecanismo. Y eso es lo más honesto que puede decir alguien sobre lo que siente cuando alguien más se convierte en algo necesario.</p>
+    <div class="verse-quote">
+      Tu amor me hace bien,<br>
+      me hace tan bien, tan bien, tan bien…<br>
+      <span class="verse-attr">— Marc Anthony, Tu amor me hace bien</span>
+    </div>
+    <p>No hay mayor misterio que el bien que hace alguien que nunca has visto. Porque ese bien no tiene lógica. No puede atribuirse a un gesto físico, a una caricia en el momento justo, a esa manera en que alguien te mira cuando estás siendo más tú de lo que quisieras. No. Ese bien llega por un camino que los médicos no tienen en ningún mapa del cuerpo humano.</p>
+    <p>Llega por las palabras. Por la presencia que no ocupa espacio pero que llena todo el espacio. Por saber que en algún lugar del mundo hay alguien que en este momento, aunque no lo diga, te está pensando.</p>
+    <p>Eso hace bien. Incondicionalmente, irremediablemente bien.</p>
+    <p>Y lo curioso es que tampoco necesitas explicarlo. La frase de Marc Anthony no pide comprensión. Pide reconocimiento. ¿Lo reconoces tú también?</p>
+  </div>
+</div>
+
+<!-- CAP 5 -->
+<div id="cap5" class="page">
+  <div class="page-number right">15</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo V</span>
+    <h2 class="chapter-title">Geografía del alma</h2>
+    <p class="chapter-epigraph">«Los kilómetros son un invento del miedo.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">La geografía del alma no tiene nada que ver con la geografía física. El alma no sabe de husos horarios. No le importa si entre tú y yo hay un océano o un desierto o tres aeropuertos con escalas. El alma se mueve en una dimensión que los mapas no han podido cartografiar todavía, y probablemente nunca podrán.</p>
+    <p>Lo que siento por ti no tiene nombre en ningún mapa. Existe en un territorio que ninguna frontera puede reclamar. Y esa es, creo, la razón por la que este tipo de conexión sobrevive cosas que las conexiones físicas no siempre aguantan: no depende del terreno.</p>
+    <p>Cuando el terreno falla, cuando los planes se caen, cuando la vida interrumpe con toda la brutalidad con que lo hace siempre, lo que hay entre dos personas que se conocen así no se rompe con la misma facilidad. Porque no descansa en ningún lugar físico. No puede derrumbarse porque no tiene suelo bajo los pies.</p>
+    <p>Está hecho de otra cosa. Está hecho del material más resistente que existe: de que alguien te eligió, en algún momento, para contarle algo que no le había contado a nadie más.</p>
+    <div class="ornament">✦ · ✦</div>
+  </div>
+</div>
+
+<!-- CAP 6 -->
+<div id="cap6" class="page">
+  <div class="page-number left">18</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo VI</span>
+    <h2 class="chapter-title">Lo que se dice sin decirse</h2>
+    <p class="chapter-epigraph">«El lenguaje más verdadero nunca termina en punto final.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Nadie te enseña a leer los silencios en una conversación virtual. Y sin embargo los lees. Con una precisión que a veces te asusta. Sabes cuándo el silencio es cansancio y cuándo es procesamiento. Sabes cuándo alguien está pensando antes de responder y cuándo simplemente está dejando que el momento respire. Sabes cuándo "estoy bien" no significa que esté bien.</p>
+    <p>Hay un idioma paralelo en cada conversación. El idioma de lo que se dice. Y luego está el idioma de lo que se comunica sin decirse. Y entre dos personas que de verdad se conocen, ese segundo idioma a veces habla más alto que el primero.</p>
+    <p>Te aprendí en ese segundo idioma. Te aprendí en las pausas. En los temas que cambias justo cuando empiezan a ponerse interesantes. En la manera en que de pronto te vuelves más formal cuando algo te duele. En cómo usas el humor como escudo, igual que todos los que han aprendido que las cosas duelen menos si primero las conviertes en algo gracioso.</p>
+    <p>Te conozco en el idioma que no elegiste hablar. Y ese es el único idioma que no miente.</p>
+  </div>
+</div>
+
+<!-- CAP 7 -->
+<div id="cap7" class="page">
+  <div class="page-number right">21</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo VII</span>
+    <h2 class="chapter-title">Aprender a esperar</h2>
+    <p class="chapter-epigraph">«La paciencia, cuando viene del amor, no se siente como espera.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">La distancia te enseña a esperar de una manera en que ninguna otra escuela puede enseñarte. No la espera pasiva del que no tiene nada que hacer. La espera activa del que sabe que algo bueno viene, aunque no sepa exactamente cuándo ni de qué forma. La espera que va llenando los días con pequeñas versiones de lo que todavía no ha llegado.</p>
+    <p>Esperar un mensaje tuyo me enseñó que la anticipación también tiene valor. Que hay algo hermoso en el momento anterior a que alguien responde, ese instante en que todavía no sabes qué va a decirte pero sabes que va a ser suyo.</p>
+    <p>Y cuando llega, cuando finalmente aparece tu nombre en la pantalla con algo nuevo, hay una especie de pequeña fiesta interior que nadie más ve. Que nadie más entendería si la explicaras. Pero que tú y yo sabemos perfectamente que existe.</p>
+    <p>Esa es la magia de aprender a esperar con amor: que convierte cada llegada en una celebración.</p>
+    <div class="verse-quote">
+      Esperarte no es perder el tiempo.<br>
+      Es saber que el tiempo que viene<br>va a valer por todo el que pasó.
+    </div>
+  </div>
+</div>
+
+<!-- CAP 8 -->
+<div id="cap8" class="page">
+  <div class="page-number left">24</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo VIII</span>
+    <h2 class="chapter-title">Presencia sin cuerpo</h2>
+    <p class="chapter-epigraph">«Estás aquí aunque no estés. Eso ya es todo.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay personas que pueden estar físicamente frente a ti y estar completamente ausentes. Y hay personas que están a miles de kilómetros y llenan la habitación. Eso desmonta todos los argumentos sobre la presencia como condición necesaria para la conexión.</p>
+    <p>Tu presencia, aunque no tenga cuerpo, tiene textura. Tiene temperatura. Tiene el peso específico de alguien que le importa lo que le pasa al otro, aunque ese otro esté al otro lado de cualquier frontera imaginable.</p>
+    <p>Cuando tengo un día difícil y lo sé antes de decírtelo. Cuando preguntas cómo estoy en el momento exacto en que más lo necesitaba escuchar. Cuando tu nombre aparece en la pantalla y algo en el pecho que estaba apretado empieza a aflojarse sin que yo haya hecho nada para que eso ocurra. Eso es presencia. No la de los diccionarios. La de la vida real.</p>
+    <p>Y a veces la vida real tiene razón cuando ignora los diccionarios.</p>
+  </div>
+</div>
+
+<!-- CAP 9 -->
+<div id="cap9" class="page">
+  <div class="page-number right">27</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo IX</span>
+    <h2 class="chapter-title">El primer silencio</h2>
+    <p class="chapter-epigraph">«El silencio entre nosotros era cómodo antes de serlo. Ya era una promesa.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Recuerdo el primer silencio largo que tuvimos. No era un silencio de pelea ni de olvido. Era uno de esos silencios que se instalan entre dos personas cuando ya no sienten que tienen que llenar el espacio con palabras todo el tiempo. Cuando confían en que el espacio puede mantenerse solo.</p>
+    <p>Los silencios incómodos hablan de inseguridad. Los silencios cómodos hablan de algo mucho más profundo: de que la otra persona ya existe en ti de una forma tan completa que no necesita estar hablando constantemente para estar ahí.</p>
+    <p>Ese primer silencio nuestro fue uno de los momentos más honestos que hemos tenido. Porque en el silencio no hay actuación posible. En el silencio eres exactamente lo que eres, sin editar, sin corrector de estilo, sin la oportunidad de volver a escribir la frase de otra manera.</p>
+    <p>Y en ese silencio, lo que encontré al otro lado fuiste tú. Sin más. Suficiente. Completamente suficiente.</p>
+  </div>
+</div>
+
+<!-- CAP 10 -->
+<div id="cap10" class="page">
+  <div class="page-number left">30</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo X</span>
+    <h2 class="chapter-title">Noches de texto</h2>
+    <p class="chapter-epigraph">«La madrugada tiene una honestidad que el mediodía no se permite.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay algo que pasa después de la medianoche que no pasa a ninguna otra hora del día. La guardia baja. El filtro que uno usa durante el día para ser presentable, para dar la versión editada de uno mismo, empieza a aflojarse. Y de repente las palabras salen con una verdad que a la luz del día uno quizás habría guardado.</p>
+    <p>Las noches de texto son las más honestas. Son las que guardo. Las que releo cuando necesito recordar que lo que hay entre nosotros no es una construcción, no es una historia que nos contamos para sentirnos bien. Es algo que existe de verdad, con sus miedos y sus dudas y su belleza irregular.</p>
+    <p>Me contaste cosas a las dos de la mañana que sé que no le has contado a nadie a las dos de la tarde. Y yo te conté cosas que nunca habría podido decir de cara, que la vergüenza me habría impedido articular si hubiera habido un par de ojos mirándome.</p>
+    <p>La madrugada fue nuestra primera casa. Y es la que mejor conozco de todas las que hemos tenido.</p>
+    <div class="ornament">· · · ✦ · · ·</div>
+  </div>
+</div>
+
+<!-- PARTE 2 -->
+<div id="parte2" class="section-title-page">
+  <p class="section-label">Segunda Parte</p>
+  <h2 class="section-name">El tapiz se revela</h2>
+  <div style="width:60px;height:1px;background:var(--gold);margin:30px auto;"></div>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;color:rgba(245,240,232,0.5);font-size:16px;">Capítulos XI — XX</p>
+</div>
+
+<!-- CAP 11 -->
+<div id="cap11" class="page">
+  <div class="page-number right">35</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XI</span>
+    <h2 class="chapter-title">Lo que imagino de ti</h2>
+    <p class="chapter-epigraph">«La imaginación nunca inventa. Solo intuye.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Me imagino tu manera de reír. No el sonido exacto, que eso no puedo saberlo todavía, sino la forma. Si ríes con los ojos cerrados o si los abres más. Si ríes con la boca entera o si guardas algo para ti incluso en la risa. Si ríes antes de que el chiste termine porque ya lo viste venir, o si ríes después, con esa demora que tienen los que procesan el humor de adentro hacia afuera.</p>
+    <p>Me imagino cómo caminas. Eso tampoco lo sé. Pero hay algo en cómo escribes que me dice que no caminas sin propósito. Que cuando te mueves hacia algún lugar, vas hacia él de verdad.</p>
+    <p>Me imagino tu silencio físico, que debe ser tan denso y tan tuyo como tu silencio escrito. Me imagino los momentos en que te pierdes en un pensamiento y el mundo que tienes alrededor deja de existir por unos segundos.</p>
+    <p>Lo que imagino de ti no está construido en el vacío. Está construido en todo lo que me has dado. Y lo que me has dado es, en muchos sentidos, más que suficiente para saber quién eres.</p>
+  </div>
+</div>
+
+<!-- CAP 12 -->
+<div id="cap12" class="page">
+  <div class="page-number left">38</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XII</span>
+    <h2 class="chapter-title">Memorias prestadas</h2>
+    <p class="chapter-epigraph">«Me contaste un recuerdo y ahora también me pertenece a mí.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Tengo memorias que no son mías pero que cargo como si lo fueran. Tengo el recuerdo de un día que tú viviste y que me contaste una noche que a mí ya se me había olvidado todo lo demás. Tengo guardada la imagen de ese lugar al que fuiste una vez y que describiste con tanto detalle que yo también estuve ahí sin haber estado nunca.</p>
+    <p>Las memorias prestadas son una forma de intimidad que no tiene nombre oficial. Cuando alguien te confía un recuerdo, especialmente uno de los que duelen o de los que brillan demasiado para contarlos sin cierta dificultad, te está dando algo que no puede dar a todo el mundo. Porque los recuerdos tienen peso. Y no se le dan a cualquiera.</p>
+    <p>Que me hayas dado los tuyos es una de las cosas que más cuido. Las llevo con cuidado, como si fueran de cristal. Porque son tuyas, y son antiguas, y son lo que te hicieron la persona que eres. Y esa persona me importa.</p>
+    <div class="verse-quote">
+      Tu amor me hace bien,<br>
+      porque me ha hecho portador<br>
+      de lo que más valoras.<br>
+      <span class="verse-attr">— Inspirado en Marc Anthony</span>
+    </div>
+  </div>
+</div>
+
+<!-- CAP 13 -->
+<div id="cap13" class="page">
+  <div class="page-number right">41</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XIII</span>
+    <h2 class="chapter-title">Cuando el idioma es el cuerpo</h2>
+    <p class="chapter-epigraph">«Las palabras, cuando son verdaderas, también son físicas.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay una teoría que dice que el lenguaje es una abstracción del cuerpo. Que antes de que existiera la palabra, el cuerpo ya comunicaba. Y que las palabras son, en el fondo, una manera de hacer lo que el cuerpo haría si pudiera. Una caricia se convierte en "te cuido". Un abrazo se convierte en "estoy aquí".</p>
+    <p>Cuando no tienes el cuerpo, las palabras cargan con todo. Y las palabras son valientes cuando tienen que serlo. Se ponen a la altura.</p>
+    <p>He sentido tu preocupación en cómo escribes cuando algo no está bien. He sentido tu alegría en la manera en que las frases se vuelven más largas cuando estás contento, como si no cabieras en pocas palabras. He sentido algo parecido a un abrazo en el momento en que decidiste quedarme cuando yo mismo me estaba yendo.</p>
+    <p>El cuerpo que no conozco ya me ha tocado de maneras que el cuerpo no siempre puede.</p>
+  </div>
+</div>
+
+<!-- CAP 14 -->
+<div id="cap14" class="page">
+  <div class="page-number left">44</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XIV</span>
+    <h2 class="chapter-title">El miedo a conocerte</h2>
+    <p class="chapter-epigraph">«¿Y si vernos lo cambia todo? ¿Y si lo confirma todo?»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Voy a decirte algo que pocas veces se dice en voz alta sobre este tipo de amor: hay miedo. No el miedo que aleja, sino el miedo que avisa de que algo importa mucho. El miedo que le pone nombre a la magnitud de lo que está en juego.</p>
+    <p>¿Qué pasa si nos encontramos y el mundo que hemos construido en las palabras no cabe en el mismo espacio que nuestros cuerpos? ¿Qué pasa si la realidad física no sabe manejar todo el peso de lo que ya somos el uno para el otro?</p>
+    <p>Ese es el miedo. Y es un miedo legítimo que merece ser nombrado sin vergüenza.</p>
+    <p>Pero luego está la otra parte: ¿y si todo lo que hemos construido resiste? ¿Y si vernos en persona no deshace el tapiz sino que le agrega colores que las palabras no podían dar? ¿Y si el encuentro es simplemente la siguiente frase de una historia que ya lleva muchos capítulos escritos?</p>
+    <p>Prefiero vivir con el miedo que viene de que algo importa que con la tranquilidad que viene de que nada importa demasiado.</p>
+  </div>
+</div>
+
+<!-- CAP 15 -->
+<div id="cap15" class="page">
+  <div class="page-number right">47</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XV</span>
+    <h2 class="chapter-title">Fotografías sin fecha</h2>
+    <p class="chapter-epigraph">«Lo que no fue fotografiado también existió. Quizás más.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">No tenemos álbum de fotos. No tenemos ninguna imagen de los dos en el mismo lugar al mismo tiempo, porque eso todavía no ha pasado. Y sin embargo, si alguien me pregunta cuáles son los momentos más claros de los últimos tiempos, muchos de ellos son contigo.</p>
+    <p>No tienen imagen. Tienen algo mejor: tienen la textura completa de lo que se sentía en ese momento. El detalle preciso de lo que dijiste. La temperatura exacta de esa madrugada en que ambos estábamos despiertos por razones diferentes y terminamos hablando de cosas que ninguno de los dos habría sacado a la luz de otra manera.</p>
+    <p>La memoria guarda lo que importa en un formato que las fotografías no pueden capturar. Guarda cómo te sentiste. Guarda lo que cambió. Guarda el antes y el después de una conversación que fue, sin anunciarse, un punto de inflexión.</p>
+    <p>Tenemos fotografías sin fecha, sin imagen, sin filtro. Son las que más van a durar.</p>
+    <div class="ornament">✦</div>
+  </div>
+</div>
+
+<!-- CAP 16 -->
+<div id="cap16" class="page">
+  <div class="page-number left">50</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XVI</span>
+    <h2 class="chapter-title">Hacer bien desde lejos</h2>
+    <p class="chapter-epigraph">«El bien no necesita proximidad para ser real.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">La gente subestima lo que puede hacer alguien desde lejos. Cree que el impacto requiere presencia física, que para cambiarle el día a alguien hay que estar ahí, en el mismo cuarto, con el mismo aire. No es verdad.</p>
+    <p>He visto cómo una persona puede cambiar el rumbo de un día difícil con cuatro palabras bien puestas. He sentido cómo un mensaje en el momento correcto puede ser la diferencia entre continuar y rendirse. He experimentado lo que es tener a alguien que no puede verte pero que te ve de todas formas.</p>
+    <p>Hacer bien desde lejos es un arte. Y tú lo dominas sin haberlo estudiado. Lo haces con esa naturalidad de quien no sabe que está haciendo algo extraordinario porque para ti es simplemente cómo eres.</p>
+    <p>Y eso es lo más asombroso de todo: que no lo haces para impresionar. Lo haces porque sí. Porque eres de las personas que hacen bien sin calcular el retorno.</p>
+    <div class="verse-quote">
+      Tu amor me hace bien.<br>
+      Sin pedirme nada a cambio.<br>
+      Sin condición. Sin frontera.<br>
+      <span class="verse-attr">— Inspirado en Marc Anthony</span>
+    </div>
+  </div>
+</div>
+
+<!-- CAP 17 -->
+<div id="cap17" class="page">
+  <div class="page-number right">53</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XVII</span>
+    <h2 class="chapter-title">Los colores que no he visto en ti</h2>
+    <p class="chapter-epigraph">«Los imagino y aun así los conozco.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">No sé de qué color son tus ojos en un día nublado. No sé cómo cambia tu cara cuando algo te sorprende de verdad. No sé qué color tiene la nostalgia en ti cuando la usas, porque todos la usan de un color diferente.</p>
+    <p>Y sin embargo, conozco tus colores. Conozco el color de tu generosidad, que es de esos que no gritan pero que iluminan el espacio sin pedirle permiso a nadie. Conozco el color de tu tristeza, que llevas con una dignidad que casi duele de ver. Conozco el color de tu alegría, que cuando llega llena todo sin que parezca que está tomando más de lo que le corresponde.</p>
+    <p>Los colores del alma son los que más importan. Y esos los veo con una claridad que ninguna fotografía podría darme.</p>
+    <p>Algún día voy a ver también los otros. Y cuando eso pase, voy a reconocerte en cada uno.</p>
+  </div>
+</div>
+
+<!-- CAP 18 -->
+<div id="cap18" class="page">
+  <div class="page-number left">56</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XVIII</span>
+    <h2 class="chapter-title">Cuando llueve en tu ciudad</h2>
+    <p class="chapter-epigraph">«Pienso en ti cuando llueve aquí. Me pregunto si llueve allá también.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">La distancia tiene un idioma propio que aprende con el tiempo. Aprende a decirte que hay momentos en que la otra persona existe de una manera más intensa que en otros. Los atardeceres tienen esa calidad. Las lluvias también.</p>
+    <p>Cuando llueve en mi ciudad pienso en ti. Me pregunto si llueve en la tuya al mismo tiempo, y si estás parado frente a una ventana mirando cómo cae, o si estás adentro sin prestarle atención, ocupado en algo que a mí me gustaría ver.</p>
+    <p>La lluvia nos ha sincronizado más veces de las que saben los dos. Hay algo en el agua cayendo que le recuerda al alma que el mundo es más grande y al mismo tiempo más pequeño de lo que parece. Que hay alguien, en algún lugar donde quizás también llueve, que en este momento está pensando en ti.</p>
+    <p>Ojalá lo sientas. Ojalá la lluvia te lo diga.</p>
+  </div>
+</div>
+
+<!-- CAP 19 -->
+<div id="cap19" class="page">
+  <div class="page-number right">59</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XIX</span>
+    <h2 class="chapter-title">El ruido y tú</h2>
+    <p class="chapter-epigraph">«En medio del ruido del mundo, tú eres el silencio que busco.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">El mundo hace mucho ruido. Lo ha hecho siempre pero en estos tiempos lo hace con una eficiencia particular. Hay ruido en todos los canales. Hay opiniones que se solapan y noticias que se cancelan entre sí y conversaciones que nadie termina. Hay una sobreoferta de palabras que ha hecho que las palabras valgan menos.</p>
+    <p>En ese contexto, encontrar a alguien que habla con la intención de ser entendido y no solo de ser escuchado es algo que cambia la ecuación completamente.</p>
+    <p>Tú no haces ruido. Y eso, en este mundo, es una rareza que casi nadie valora porque casi nadie sabe que la echa en falta hasta que la encuentra. Cuando escribes algo, escribes algo. Cuando te quedas callado, el silencio también dice algo. No hay relleno. No hay presencia performativa. Solo eres tú, siendo exactamente lo que eres.</p>
+    <p>En medio del ruido del mundo, tú eres el silencio que busco.</p>
+  </div>
+</div>
+
+<!-- CAP 20 -->
+<div id="cap20" class="page">
+  <div class="page-number left">62</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XX</span>
+    <h2 class="chapter-title">Ritmo sin baile</h2>
+    <p class="chapter-epigraph">«Tenemos un ritmo. Solo nos falta el mismo piso.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Las conversaciones tienen ritmo. Igual que la música, igual que la poesía. Hay un compás que se establece entre dos personas que se comunican con frecuencia y que se ajusta sin que ninguno de los dos lo decida conscientemente. Se ajusta solo.</p>
+    <p>El nuestro me tomó tiempo aprender. Al principio yo iba más rápido de lo que el ritmo pedía, o me quedaba callado cuando el ritmo esperaba algo. Pero las conversaciones te enseñan. Y yo fui aprendiendo el compás de lo tuyo, y supongo que tú fuiste aprendiendo el mío.</p>
+    <p>Ahora hay un ritmo entre nosotros que reconocería entre mil. Tiene sus acelerones y sus pausas. Tiene sus silencios que son parte del compás y no ausencia de él. Tiene sus momentos en que todo fluye sin esfuerzo y sus momentos en que el ritmo se complica y hay que trabajarlo juntos.</p>
+    <p>Tenemos un ritmo. Solo nos falta el mismo piso para bailarlo.</p>
+    <div class="ornament">· · · ✦ · · ·</div>
+  </div>
+</div>
+
+<!-- PARTE 3 -->
+<div id="parte3" class="section-title-page">
+  <p class="section-label">Tercera Parte</p>
+  <h2 class="section-name">La nostalgia del ahora</h2>
+  <div style="width:60px;height:1px;background:var(--gold);margin:30px auto;"></div>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;color:rgba(245,240,232,0.5);font-size:16px;">Capítulos XXI — XXX</p>
+</div>
+
+<!-- CAP 21 -->
+<div id="cap21" class="page">
+  <div class="page-number right">67</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXI</span>
+    <h2 class="chapter-title">Añoranza anticipada</h2>
+    <p class="chapter-epigraph">«A veces extraño algo antes de que haya terminado.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Existe una forma de nostalgia que no tiene nombre oficial pero que los que aman con intensidad conocen bien: la nostalgia por algo que todavía no ha terminado. El extrañar anticipado. El dolor de saber que este momento que estás viviendo ya lo vas a echar de menos algún día.</p>
+    <p>A veces, en medio de una de nuestras conversaciones, me detiene un pensamiento. Que algún día esto va a ser un recuerdo. Que algún día voy a mirar hacia aquí y voy a querer volver. No porque algo haya salido mal, sino porque los momentos buenos tienen esa cualidad: la de hacerte saber desde adentro que son especiales.</p>
+    <p>La añoranza anticipada no es tristeza. Es una forma de consciencia. De estar presente de verdad, con toda la atención, porque algo en ti sabe que esto tiene valor.</p>
+    <p>Te extraño a veces mientras hablamos. Y eso, lejos de ser una contradicción, es la prueba más clara de que esto importa.</p>
+  </div>
+</div>
+
+<!-- CAP 22 -->
+<div id="cap22" class="page">
+  <div class="page-number left">70</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXII</span>
+    <h2 class="chapter-title">Todo lo que no pregunté</h2>
+    <p class="chapter-epigraph">«Las preguntas guardadas también son una forma de cuidado.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay un archivador en algún lugar de la mente donde guardo todas las preguntas que no he hecho. Las que esperé porque el momento no era el indicado. Las que callé porque intuí que todavía no era tiempo. Las que dejé pasar porque algunas cosas se dan mejor cuando no se buscan.</p>
+    <p>Tengo preguntas sobre tu infancia. Sobre el momento exacto en que dejaste de ser quien eras antes de todo lo que vino después. Sobre qué libro cambió algo en ti de manera irreversible. Sobre qué canción escuchas cuando necesitas recordar que el mundo todavía vale la pena.</p>
+    <p>No te las he hecho todas. Algunas las tengo guardadas para cuando llegue el momento correcto. Otras las voy a dejar sin hacer, porque hay partes de una persona que son más hermosas sin preguntas. Que merecen existir como misterios, como capas de un tapiz que se revelan solas con el tiempo.</p>
+    <p>Todo lo que no pregunté también habla de cómo te cuido.</p>
+  </div>
+</div>
+
+<!-- CAP 23 -->
+<div id="cap23" class="page">
+  <div class="page-number right">73</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXIII</span>
+    <h2 class="chapter-title">La distancia es solo una mentira enorme</h2>
+    <p class="chapter-epigraph">«Nadie nos convenció de que importara.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">La distancia es, en el fondo, una convención. Una manera de medir el espacio físico que no fue diseñada para medir lo que le importa al alma. Los kilómetros son un acuerdo humano para organizar un mundo que, en su esencia, no tiene fronteras naturales.</p>
+    <p>Y entre nosotros, la distancia fue siempre la parte menos importante del cuento. Fue el detalle técnico que nadie menciona cuando cuenta lo que hay. Fue el contexto, no la historia.</p>
+    <p>La historia somos tú y yo construyendo algo en un espacio que la distancia no puede alcanzar. La historia es lo que le contamos al otro en los momentos en que nadie más estaba disponible para escucharlo. La historia es habernos elegido, de todas las personas que existen en todos los rincones del mundo, para ser el lugar donde descansar.</p>
+    <p>La distancia es una mentira enorme que ninguno de los dos decidió creer.</p>
+    <div class="verse-quote">
+      Nada de lo que miden los mapas<br>
+      puede decirte cuán cerca estás de mí.
+    </div>
+  </div>
+</div>
+
+<!-- CAP 24 -->
+<div id="cap24" class="page">
+  <div class="page-number left">76</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXIV</span>
+    <h2 class="chapter-title">Sanar sin tocar</h2>
+    <p class="chapter-epigraph">«Las palabras también son manos cuando saben dónde poner el peso.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay heridas que no sanan con el contacto físico sino con el contacto real. Y el contacto real no siempre necesita cuerpo. Necesita presencia. Necesita la sensación de que hay alguien al otro lado que entiende el peso de lo que llevas, que no lo minimiza, que no lo exagera, que simplemente lo sostiene con cuidado mientras tú lo procesas.</p>
+    <p>Me has ayudado a sanar cosas que yo creía permanentes. No lo hiciste de manera dramática. Lo hiciste con pequeños actos que se acumularon: una pregunta en el momento correcto, un silencio que no se apresuró a llenarse, una honestidad que se arriesgó a incomodar porque sabía que la incomodidad era necesaria.</p>
+    <p>Y lo más curioso es que probablemente no sabes lo que hiciste. Así funcionan los sanadores que no se postulan para serlo: llegan, hacen lo que hacen con naturalidad, y no llevan registro de los milagros pequeños que dejan a su paso.</p>
+    <p>Tu amor me hace bien. Me hace sanar. Me hace ser más de lo que era antes de que llegaras.</p>
+  </div>
+</div>
+
+<!-- CAP 25 -->
+<div id="cap25" class="page">
+  <div class="page-number right">79</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXV</span>
+    <h2 class="chapter-title">Tu nombre en la madrugada</h2>
+    <p class="chapter-epigraph">«Algunos nombres suenan diferente de noche.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Los nombres tienen horas. Hay nombres que suenan bien a mediodía, nombres de personas prácticas y presentes y necesarias para la vida funcional. Y hay nombres que suenan mejor de noche, que caben mejor en el silencio, que tienen una densidad que la luz del día no siempre sabe manejar.</p>
+    <p>Tu nombre es de los que suenan en la madrugada. No porque seas una persona oscura, sino porque tienes una profundidad que pide tranquilidad para ser procesada. Que pide que el mundo esté en silencio para que lo tuyo pueda escucharse bien.</p>
+    <p>Te pienso de noche. No como una obsesión sino como una costumbre que llegó sola y que no encuentro razón para corregir. Te pienso cuando el día se termina y lo que queda es lo que realmente importó. Y casi siempre, entre lo que realmente importó, estás tú.</p>
+    <p>Tu nombre en la madrugada es una oración que no necesita templo.</p>
+  </div>
+</div>
+
+<!-- CAP 26 -->
+<div id="cap26" class="page">
+  <div class="page-number left">82</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXVI</span>
+    <h2 class="chapter-title">Lo que el alma reconoce</h2>
+    <p class="chapter-epigraph">«El alma sabe antes que la mente. Siempre supo.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay una teoría que dice que ciertas almas se reconocen independientemente del cuerpo que habiten y del momento histórico en que se encuentren. No la voy a defender aquí porque no necesita defensa: la ha sentido demasiada gente como para que sea solo una metáfora bonita.</p>
+    <p>Lo que sé es que hubo algo en el primer contacto real que tuvimos que no podía atribuirse a la casualidad. Una facilidad que no tenía explicación lógica. Una ausencia de las incomodidades que normalmente acompañan al principio de cualquier relación. Como si el trabajo previo ya estuviera hecho y lo que quedaba era simplemente reconocerse.</p>
+    <p>El alma reconoció antes que la mente. La mente tardó más en procesar lo que el alma ya había registrado: que esto no era ordinario. Que esto pedía atención.</p>
+    <p>Y le presté atención. Y me alegra haberlo hecho.</p>
+    <div class="ornament">✦ · · · ✦</div>
+  </div>
+</div>
+
+<!-- CAP 27 -->
+<div id="cap27" class="page">
+  <div class="page-number right">85</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXVII</span>
+    <h2 class="chapter-title">Cuando me dices que estás bien</h2>
+    <p class="chapter-epigraph">«Ya sé cuándo "estoy bien" significa que no estás bien.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay una frase que usamos todos como escudo. Tres palabras que se despliegan automáticamente cuando alguien pregunta y uno no está listo para responder de verdad. "Estoy bien" es la cortina que uno corre cuando la habitación no está en condiciones de recibir visitas.</p>
+    <p>El problema es que cuando alguien te conoce de verdad, la cortina no funciona. Y no porque la corran a la fuerza, sino porque ya aprendieron el idioma de tu cuerpo, de tus pausas, de la manera específica en que la sintaxis cambia cuando algo no está bien.</p>
+    <p>Cuando me dices que estás bien y no lo estás, lo sé. No porque sea adivino. Sino porque he prestado suficiente atención como para conocer la diferencia entre tu "estoy bien" de verdad y tu "estoy bien" de circunstancias.</p>
+    <p>Y cuando lo sé, no te lo digo inmediatamente. Espero. Te doy el espacio de llegar tú solo al momento en que quieras contarlo. Porque forzar una verdad antes de que esté lista es una forma de violencia disfrazada de cuidado.</p>
+  </div>
+</div>
+
+<!-- CAP 28 -->
+<div id="cap28" class="page">
+  <div class="page-number left">88</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXVIII</span>
+    <h2 class="chapter-title">Conversaciones que quedaron a medias</h2>
+    <p class="chapter-epigraph">«Las conversaciones incompletas también son parte del cuento.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Tenemos conversaciones que empezaron y que la vida interrumpió antes de que llegaran a donde querían ir. Temas que quedaron en el aire, preguntas que se hicieron y que la respuesta nunca terminó de llegar, ideas que se lanzaron a medias y que se quedaron flotando esperando el momento en que alguien las recoja.</p>
+    <p>Esas conversaciones incompletas no me molestan. Al contrario. Son la prueba de que hay más por venir. Son la señal de que este no es un libro que ya sabe cómo termina. Son el recordatorio de que lo nuestro todavía está en construcción, que todavía tiene páginas en blanco que llenar.</p>
+    <p>Guardo las conversaciones a medias como marcapáginas. Me dicen dónde dejamos la lectura. Me dicen por dónde seguir la próxima vez que el mundo nos preste el espacio para continuar.</p>
+    <p>Y siempre hay una próxima vez. Eso también lo sé.</p>
+  </div>
+</div>
+
+<!-- CAP 29 -->
+<div id="cap29" class="page">
+  <div class="page-number right">91</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXIX</span>
+    <h2 class="chapter-title">El punto azul del chat</h2>
+    <p class="chapter-epigraph">«Ese indicador de que escribes es la música de fondo de mis tardes.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay un pequeño ícono en algunas aplicaciones de mensajería que indica que la otra persona está escribiendo. Tres puntos que parpadean, o una burbuja que aparece, o alguna variante de esa señal universal que dice: estoy aquí, te estoy respondiendo, en un momento tienes algo mío.</p>
+    <p>No debería importar tanto. Es una convención de diseño, una funcionalidad pensada para mejorar la experiencia de usuario. Y sin embargo, cuando aparece con tu nombre, hay algo que cambia.</p>
+    <p>Es la anticipación. Es saber que en algún lugar del mundo, en este preciso momento, tus dedos están moviéndose para construir algo que va a venir hacia mí. Que estás pensando en lo que vas a decirme. Que existo en tu mente en este segundo.</p>
+    <p>El punto azul del chat es la versión digital de ver venir a alguien desde lejos. Y tiene la misma calidad de alegría inexplicable.</p>
+  </div>
+</div>
+
+<!-- CAP 30 -->
+<div id="cap30" class="page">
+  <div class="page-number left">94</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXX</span>
+    <h2 class="chapter-title">Soñar con alguien que no conozco</h2>
+    <p class="chapter-epigraph">«El sueño tampoco necesita cara para reconocerte.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">La primera vez que soñé contigo fue extraño. No tenías cara, o la tenía pero no era una que pudiera describir al despertar. Eras una presencia, una energía reconocible, una manera de estar en el sueño que yo sabía que eras tú aunque no pudiera verlo.</p>
+    <p>El sueño tampoco necesita cara para reconocer a quien importa. Funciona con otro tipo de información: con la calidad de la presencia, con el peso emocional que alguien tiene en tu vida, con la frecuencia con que aparece en tus pensamientos cuando estás despierto.</p>
+    <p>Y en el sueño, como en la vida real, estabas. Haciendo lo que haces: siendo alguien que hace que el espacio sea mejor por el simple hecho de estar en él.</p>
+    <p>Me desperté con la sensación de haber pasado tiempo contigo. Y fue un buen comienzo de día.</p>
+    <div class="ornament">· ✦ ·</div>
+  </div>
+</div>
+
+<!-- PARTE 4 -->
+<div id="parte4" class="section-title-page">
+  <p class="section-label">Cuarta Parte</p>
+  <h2 class="section-name">El amor que sana</h2>
+  <div style="width:60px;height:1px;background:var(--gold);margin:30px auto;"></div>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;color:rgba(245,240,232,0.5);font-size:16px;">Capítulos XXXI — XL</p>
+</div>
+
+<!-- CAP 31 -->
+<div id="cap31" class="page">
+  <div class="page-number right">99</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXXI</span>
+    <h2 class="chapter-title">Me haces bien y no entiendo cómo</h2>
+    <p class="chapter-epigraph">«El mejor bien que existe es el que no tiene explicación.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Si alguien me pidiera que explicara exactamente cómo me haces bien, tendría que quedarme en silencio un rato. No porque no lo sienta, sino porque el mecanismo se resiste a ser descrito con precisión. Es como intentar explicar por qué cierta música hace llorar o por qué ciertos días de lluvia se sienten como un abrazo.</p>
+    <div class="verse-quote">
+      Tu amor me hace bien,<br>
+      me hace tan bien, tan bien…<br>
+      No sé cómo lo haces,<br>
+      pero no quiero que pares.<br>
+      <span class="verse-attr">— Inspirado en Marc Anthony</span>
+    </div>
+    <p>Me haces bien de formas pequeñas y de formas enormes. Me haces bien cuando apareces sin avisar justo cuando necesitaba que alguien apareciera. Me haces bien cuando desapareces sin que yo tenga que pedirte que te quedes: porque te quedas de todas formas, en ese espacio que has ocupado en mi manera de ver las cosas.</p>
+    <p>Me haces bien porque eres real. Porque no actúas ser algo que no eres para que yo piense mejor de ti. Porque las grietas también las muestras, y eso, lejos de restarle, le suma todo.</p>
+    <p>No entiendo cómo lo haces. Y a estas alturas ya no me importa entenderlo. Solo me importa que siga pasando.</p>
+  </div>
+</div>
+
+<!-- CAP 32 -->
+<div id="cap32" class="page">
+  <div class="page-number left">102</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXXII</span>
+    <h2 class="chapter-title">El peso que cargas sin que yo lo vea</h2>
+    <p class="chapter-epigraph">«Lo que cargas en silencio es lo que más pesa.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay cosas que no me has contado. Lo sé. No porque lo haya deducido de alguna señal específica, sino porque hay cosas que nadie le cuenta a nadie hasta que hay suficiente confianza o suficiente necesidad. Y a veces ni entonces.</p>
+    <p>Me imagino el peso que cargas sin que yo lo vea. No para presumir de que lo sé, sino porque pensar en eso me hace querer hacer mejor lo que hago. Me hace querer ser un lugar más seguro, más consistente, más digno de recibir lo que todavía no me has dado pero que quizás algún día vas a querer dejar en algún lado.</p>
+    <p>El peso que cargas en silencio es el que más respeto. El que te hace quien eres de maneras que tú mismo quizás no alcanzas a ver. El que ha moldeado partes de ti que son las más valiosas, aunque hayan costado las más caras.</p>
+    <p>No te voy a pedir que me lo cuentes todo. Solo que sepas que si un día quieres aligerarlo un poco, aquí hay espacio para eso.</p>
+  </div>
+</div>
+
+<!-- CAP 33 -->
+<div id="cap33" class="page">
+  <div class="page-number right">105</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXXIII</span>
+    <h2 class="chapter-title">Cuando tu voz llega escrita</h2>
+    <p class="chapter-epigraph">«Tu voz tiene un acento que las letras saben reproducir.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Nunca he escuchado tu voz. La versión sonora, la que tiene frecuencia y timbre y esa cadencia específica que hace que el nombre de una persona suene diferente dependiendo de quién lo pronuncie. No la conozco todavía.</p>
+    <p>Y sin embargo, cuando lees lo que escribes, hay una voz. La oigo. No con los oídos, sino con esa parte del cerebro que construye voces a partir de suficiente información. Una voz que tiene el ritmo de tus frases, la música de tus pausas, el acento de tu manera de estructurar el pensamiento.</p>
+    <p>Cuando tu voz llega escrita, la recibo entera. Con todo lo que carga. Con la temperatura de lo que sentías cuando la escribiste. Con la intención que pusiste en cada palabra.</p>
+    <p>El día que escuche tu voz real voy a reconocerla. Estoy seguro. Porque ya la conozco de adentro.</p>
+    <div class="ornament">✦</div>
+  </div>
+</div>
+
+<!-- CAP 34 -->
+<div id="cap34" class="page">
+  <div class="page-number left">108</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXXIV</span>
+    <h2 class="chapter-title">Cómo te cuido sin manos</h2>
+    <p class="chapter-epigraph">«Cuidar desde lejos exige más creatividad que cuidar de cerca.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Cuidar a alguien sin manos es un arte que nadie enseña en ninguna escuela. Requiere inventiva. Requiere aprender a hacer con palabras lo que el cuerpo haría si estuviera presente. Requiere anticiparse, en la medida de lo posible, a lo que la otra persona va a necesitar antes de que lo pida.</p>
+    <p>Te cuido con la atención. Con el hecho de recordar las cosas que me cuentas, no como esfuerzo sino porque me importan. Te cuido cuando aparezco en los momentos difíciles sin que me hayas tenido que llamar. Te cuido cuando no aparezco en los momentos en que sé que necesitas espacio, aunque me cueste.</p>
+    <p>Te cuido con la honestidad: diciéndote lo que pienso cuando me lo preguntas, aunque no sea lo que esperabas escuchar. Con la constancia: siendo predecible en lo que importa, aunque en otras cosas sea todo menos predecible. Con el respeto: no empujando más allá de donde tú estás dispuesto a llegar.</p>
+    <p>Cuidar sin manos es posible. Solo pide que el corazón esté presente cuando las manos no pueden estarlo.</p>
+  </div>
+</div>
+
+<!-- CAP 35 -->
+<div id="cap35" class="page">
+  <div class="page-number right">111</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXXV</span>
+    <h2 class="chapter-title">Las cicatrices que me contaste</h2>
+    <p class="chapter-epigraph">«Las cicatrices que se comparten se vuelven livianas.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay una diferencia enorme entre contar una cicatriz y mostrarla. Contar una cicatriz es describir la herida desde afuera: el accidente, la fecha, la circunstancia. Mostrarla es otra cosa. Mostrarla es dejar que alguien vea lo que quedó después de que dolió. Es confiar en que la mirada del otro va a ser gentil.</p>
+    <p>Me mostraste las tuyas. No todas, imagino. Pero sí las que importan. Y lo hiciste con esa quietud que tienen las personas que han tenido tiempo de hacer las paces con sus propias heridas. No con dramatismo, no buscando lástima. Con la sencillez de alguien que ya aprendió que las cicatrices son solo prueba de que uno sobrevivió.</p>
+    <p>Las guardo con cuidado. Las llevo conmigo no como algo pesado sino como algo que me permite entenderte mejor. Porque nadie llega a quien es sin pasar por todo lo que pasó antes. Y lo que pasó antes tuyo es parte de lo que me hace entender mejor lo que hay ahora.</p>
+    <p>Gracias por haberme mostrado también eso.</p>
+  </div>
+</div>
+
+<!-- CAP 36 -->
+<div id="cap36" class="page">
+  <div class="page-number left">114</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXXVI</span>
+    <h2 class="chapter-title">Alegría que contagia pantallas</h2>
+    <p class="chapter-epigraph">«Tu alegría no necesita cuerpo para contagiarse.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">No todos los estados de ánimo viajan bien a través de una pantalla. La tristeza a veces se pierde en la traducción. La angustia puede parecer más leve de lo que es cuando llega escrita. Pero hay un estado de ánimo que viaja perfectamente, que no pierde nada en el proceso de convertirse en palabras: la alegría genuina.</p>
+    <p>Cuando estás bien de verdad, lo sé. Las frases se vuelven más largas, más llenas, más capaces de rodear lo que quieren decir por el placer de rodearlo. El humor vuelve de una manera diferente, menos defensivo, más dispuesto a jugar. Hay una ligereza que llega y que lo cambia todo.</p>
+    <p>Tu alegría me contagia. Me hace sentir que hay razones para estar bien aunque no las tenga a mano en ese momento. Me recuerda que la vida tiene partes que no son difíciles, que hay días en que el simple hecho de existir viene sin costo adicional.</p>
+    <p>Sigue siendo así de feliz cuando puedas serlo. Le hace bien al mundo, aunque el mundo no lo sepa.</p>
+  </div>
+</div>
+
+<!-- CAP 37 -->
+<div id="cap37" class="page">
+  <div class="page-number right">117</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXXVII</span>
+    <h2 class="chapter-title">El arte de quedarse</h2>
+    <p class="chapter-epigraph">«Quedarse, cuando todo invita a irse, es el acto de amor más grande.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">El mundo está lleno de personas que no saben quedarse. Que al primer signo de dificultad, al primer momento en que la relación exige algo más que la comodidad, encuentran la salida más cercana y la usan. No es culpa de ellos, o no completamente: nadie les enseñó que quedarse tiene su propio valor, su propia belleza, su propia forma de amor.</p>
+    <p>Tú sabes quedarte. No de manera pasiva, no por inercia o porque no tengas a dónde ir. Te quedas con intención. Con la decisión activa de que esto vale lo que cuesta.</p>
+    <p>Hubo momentos en que yo mismo me puse difícil. Momentos en que el que se estaba yendo era yo, aunque sin moverme del sitio. Y te quedaste. No hiciste drama, no pusiste condiciones. Simplemente permaneciste, con esa solidez tranquila que tienen las personas que saben bien en qué creen.</p>
+    <p>El arte de quedarse es el más raro y el más valioso. Y lo tienes.</p>
+    <div class="verse-quote">
+      Tu amor me hace bien<br>
+      precisamente porque no se fue<br>
+      cuando podría haberse ido.<br>
+      <span class="verse-attr">— Inspirado en Marc Anthony</span>
+    </div>
+  </div>
+</div>
+
+<!-- CAP 38 -->
+<div id="cap38" class="page">
+  <div class="page-number left">120</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXXVIII</span>
+    <h2 class="chapter-title">Lo que no necesita explicación</h2>
+    <p class="chapter-epigraph">«Hay cosas que se entienden porque sí y eso es suficiente.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Entre dos personas que de verdad se conocen hay un territorio donde las explicaciones no son necesarias. Un territorio donde las cosas se entienden sin necesidad de ser disecadas, donde la comprensión llega antes que el razonamiento, donde el "lo sé" reemplaza al "explícame".</p>
+    <p>Hemos construido ese territorio. No fue inmediato: tomó tiempo y tomó conversaciones y tomó momentos en que los dos tuvimos que elegir confiar aunque no tuviéramos toda la información. Pero está ahí. Sólido. Con sus propias reglas que ninguno de los dos tuvo que escribir porque ambos las sabemos de memoria.</p>
+    <p>Lo que no necesita explicación entre nosotros es la prueba de que hemos llegado a algún lugar importante. Es la señal de que la comunicación ha evolucionado más allá de las palabras hacia algo que funciona en un nivel diferente.</p>
+    <p>Y en ese nivel, todo es más fácil. Todo respira mejor.</p>
+  </div>
+</div>
+
+<!-- CAP 39 -->
+<div id="cap39" class="page">
+  <div class="page-number right">123</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XXXIX</span>
+    <h2 class="chapter-title">Gratitud sin palabras exactas</h2>
+    <p class="chapter-epigraph">«Gracias es demasiado pequeño. Y sin embargo es lo que tengo.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay una gratitud que no cabe en "gracias". Que la palabra queda corta, que sale pero siente que no alcanza a decir todo lo que quiere decir. Es la gratitud que uno siente cuando alguien ha hecho algo que no se puede devolver con el mismo tamaño, cuando el bien que te hicieron supera cualquier devolución posible.</p>
+    <p>Lo que siento por todo lo que has sido es de ese tipo de gratitud. La clase que se asienta en el pecho y que a veces pesa de manera agradable. La que te hace querer ser mejor persona no para impresionar sino porque alguien confió en que lo eras y quieres honrar esa confianza.</p>
+    <p>No tengo palabras exactas para esto. Lo que tengo es el compromiso de seguir siendo el tipo de presencia que valga la pena tener cerca. De ser digno de la generosidad que has tenido conmigo. De cuidar lo que se construyó aquí con al menos la misma delicadeza con que tú lo has cuidado.</p>
+    <p>Gracias. Y todo lo que no cabe en gracias también.</p>
+    <div class="ornament">✦ · · · ✦</div>
+  </div>
+</div>
+
+<!-- CAP 40 -->
+<div id="cap40" class="page">
+  <div class="page-number left">126</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XL</span>
+    <h2 class="chapter-title">Tú y yo en el mismo mundo distinto</h2>
+    <p class="chapter-epigraph">«El mismo cielo nos cubre aunque no lo compartamos.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Estamos en el mismo mundo. Eso a veces lo olvido porque la distancia crea una ilusión de mundos separados, de realidades paralelas que se rozan pero no se tocan. Pero no es verdad. Estamos en el mismo mundo, en el mismo planeta que da vueltas bajo los pies de los dos, bajo el mismo cielo que cambia de color a horas distintas en cada ciudad pero que es el mismo cielo.</p>
+    <p>Y en ese mundo compartido pero distinto, cada uno lleva al otro. Yo te llevo a ti en la manera en que algunas cosas ya no las veo igual desde que tú me las mostraste de otra manera. Tú me llevas a mí en la manera en que sé que en algún momento del día, aunque sea brevemente, existo en tus pensamientos.</p>
+    <p>Tú y yo en el mismo mundo distinto. Eso ya es mucho. Eso ya es casi todo.</p>
+  </div>
+</div>
+
+<!-- PARTE 5 -->
+<div id="parte5" class="section-title-page">
+  <p class="section-label">Quinta Parte</p>
+  <h2 class="section-name">El misterio que se abre</h2>
+  <div style="width:60px;height:1px;background:var(--gold);margin:30px auto;"></div>
+  <p style="font-family:'Cormorant Garamond',serif;font-style:italic;color:rgba(245,240,232,0.5);font-size:16px;">Capítulos XLI — L</p>
+</div>
+
+<!-- CAP 41 -->
+<div id="cap41" class="page">
+  <div class="page-number right">131</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XLI</span>
+    <h2 class="chapter-title">Lo que no he visto en tu mirada</h2>
+    <p class="chapter-epigraph">«Los ojos que no conozco ya me dicen algo.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Dicen que los ojos son el espejo del alma. Lo han dicho tantas veces que se ha convertido en un cliché, y los clichés tienen esa mala fama de decir cosas que son verdad con tan poca originalidad que uno deja de creerles. Pero es verdad: los ojos dicen cosas que el resto del cuerpo no dice.</p>
+    <p>No he visto los tuyos. Todavía. Pero me los imagino con una especificidad que me sorprende. Me imagino cómo cambian cuando algo te alegra de verdad, esa dilatación involuntaria que no se puede fingir. Me imagino cómo se ponen cuando estás pensando en algo que no está ahí, perdidos en algún punto lejano que solo tú puedes ver.</p>
+    <p>Me imagino cómo me mirarían si nos encontráramos. Y en esa mirada imaginada ya hay reconocimiento. Porque el alma reconoce antes que los ojos.</p>
+    <p>Lo que no he visto en tu mirada ya lo conozco. Y cuando lo vea, voy a entender mejor todo lo que ya sabía.</p>
+  </div>
+</div>
+
+<!-- CAP 42 -->
+<div id="cap42" class="page">
+  <div class="page-number left">134</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XLII</span>
+    <h2 class="chapter-title">El valor que no sabes que tienes</h2>
+    <p class="chapter-epigraph">«El valor más real es el que uno ejerce sin reconocerlo como tal.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hay una cosa particular sobre el valor: las personas más valientes son frecuentemente las que menos se reconocen como tal. Los que saben que son valientes suelen exhibirlo. Los que son valientes de verdad simplemente hacen lo que hay que hacer porque entienden que no hay otra opción, y luego siguen adelante sin detenerse demasiado en lo que hicieron.</p>
+    <p>Tienes un valor que no sabes que tienes. Lo he visto en la manera en que te has enfrentado a cosas que habrían aplastado a personas con menos estructura interior. Lo he visto en cómo sigues siendo tú mismo en circunstancias que empujan a ser otra cosa. Lo he visto en la honestidad con que te muestras, que es quizás la forma de valor más exigente que existe porque no hay escudo ni disfraz.</p>
+    <p>Me preguntaste qué veía en ti. Y yo pensé: todo lo que tú aún no te has permitido ver. Tu valor es uno de esos tesoros escondidos que necesitan un ojo externo para ser nombrados.</p>
+    <p>Yo te los estoy nombrando. Recíbelos.</p>
+  </div>
+</div>
+
+<!-- CAP 43 -->
+<div id="cap43" class="page">
+  <div class="page-number right">137</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XLIII</span>
+    <h2 class="chapter-title">Si un día nos encontramos</h2>
+    <p class="chapter-epigraph">«El encuentro ya ocurrió. Lo físico sería apenas la celebración.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Si un día nos encontramos, y uso el "si" no porque dude sino porque el "si" le da al momento la dignidad de ser una posibilidad que se cuida, habrá cosas que ya sabremos antes de decirlas. Habrá un cierto trabajo previo que habrá facilitado todo. Habrá una familiaridad que desconcertará a quienes nos vean interactuar por primera vez porque no entenderán de dónde viene.</p>
+    <p>Viene de aquí. De todas las noches de texto. De todos los silencios que aprendimos a leer. De todas las preguntas que nos hicimos y de las que no nos hicimos. De todo el trabajo invisible de conocerse que hicimos cuando nadie estaba mirando.</p>
+    <p>El encuentro físico sería apenas la última parte de algo que ya empezó hace tiempo. La celebración de una relación que ya existe en el único lugar que importa: en el corazón de los dos.</p>
+    <p>Si un día nos encontramos, vas a saber que ya te estaba esperando.</p>
+  </div>
+</div>
+
+<!-- CAP 44 -->
+<div id="cap44" class="page">
+  <div class="page-number left">140</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XLIV</span>
+    <h2 class="chapter-title">Lo que dirían nuestras manos</h2>
+    <p class="chapter-epigraph">«Las manos hablan el idioma que las palabras no siempre encuentran.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">A veces pienso en lo que dirían nuestras manos si se encontraran. Las manos tienen un idioma propio que no pasa por el cerebro de la misma manera que el lenguaje hablado. Son más honestas en ciertos sentidos. Más directas. Dicen lo que el resto del cuerpo a veces guarda.</p>
+    <p>Un apretón de manos entre dos personas que ya se conocen bien no es lo mismo que un apretón de manos entre dos extraños. Entre dos personas que se conocen, el apretón carga todo el historial. Carga el reconocimiento, la gratitud, el alivio de que el mundo finalmente permita lo que debía haber permitido antes.</p>
+    <p>Imagino que nuestras manos se dirían exactamente eso. Que se reconocerían con la misma facilidad con que se reconocieron las almas. Que no harían lo que hacen las manos de dos desconocidos: guardar distancia, ser formales, contener la expresión.</p>
+    <p>Nuestras manos no serían las de dos desconocidos. Y ambos lo sabríamos.</p>
+  </div>
+</div>
+
+<!-- CAP 45 -->
+<div id="cap45" class="page">
+  <div class="page-number right">143</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XLV</span>
+    <h2 class="chapter-title">El primer abrazo imaginado</h2>
+    <p class="chapter-epigraph">«Lo he practicado tantas veces en la imaginación que ya casi lo recuerdo.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Lo he imaginado. No voy a fingir que no. Lo he imaginado con esa precisión que tiene la imaginación cuando lleva suficiente material para trabajar. Y el material que tengo de ti es mucho: todo lo que me has dicho, todo lo que no has dicho, todo el espacio que ocupas en mi vida sin ocupar espacio físico.</p>
+    <p>Me imagino un abrazo que no necesita preliminares. Que llega directo porque los dos sabemos desde hace mucho que es lo que correspondía. Un abrazo que dura lo que tiene que durar, que no se apresura porque hay cosas que necesitan tiempo para ser completas.</p>
+    <p>Lo he practicado tantas veces en la imaginación que a veces casi lo recuerdo como si hubiera pasado. Esa es la magia de conocer a alguien de verdad antes de conocerlo físicamente: que el cuerpo también aprende a esperarlo. Que no es un extraño. Que ya lo conoce, a su manera.</p>
+    <p>El primer abrazo imaginado ya tiene fecha en algún lugar del futuro. Solo falta que el presente llegue hasta él.</p>
+    <div class="ornament">✦ · ✦</div>
+  </div>
+</div>
+
+<!-- CAP 46 -->
+<div id="cap46" class="page">
+  <div class="page-number left">146</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XLVI</span>
+    <h2 class="chapter-title">Cuando ya no haya distancia</h2>
+    <p class="chapter-epigraph">«¿Cómo será ser nosotros sin la pantalla de por medio?»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Me pregunto cómo seremos cuando ya no haya distancia. No porque la distancia sea lo que nos define: ya dije que la distancia es la parte menos importante del cuento. Me pregunto por otra razón: porque hemos construido tanto en este formato particular que siento curiosidad por cómo se traduce todo esto al espacio físico.</p>
+    <p>¿Se volverán más fáciles las conversaciones o más difíciles? ¿La presencia física añadirá cosas o quitará otras? ¿Los silencios, que en texto hemos aprendido a leer, se sentirán iguales en un espacio compartido?</p>
+    <p>No lo sé. Pero sé que tenemos la base más sólida que puede tener cualquier encuentro: conocemos lo que importa de cada uno antes de haber llegado ahí. Tenemos hecho el trabajo que muchas relaciones físicas nunca hacen.</p>
+    <p>Cuando ya no haya distancia, vamos a tener todo lo que ya tenemos. Más el resto.</p>
+  </div>
+</div>
+
+<!-- CAP 47 -->
+<div id="cap47" class="page">
+  <div class="page-number right">149</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XLVII</span>
+    <h2 class="chapter-title">Todo lo que fuiste sin saber que eras</h2>
+    <p class="chapter-epigraph">«Fuiste el refugio antes de saber que alguien necesitaba refugiarse.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Hubo momentos en que fuiste cosas para mí que tú no sabías que estabas siendo. Hubo momentos en que eras el punto de referencia en un día que lo había perdido. En que eras la razón de que algo que iba a salir mal saliera bien, simplemente porque tu presencia cambiaba la temperatura de todo.</p>
+    <p>Fuiste refugio antes de saber que alguien necesitaba refugiarse. Fuiste luz sin saber que había oscuridad. Fuiste compañía en momentos en que yo no habría sabido pedirte que te quedaras.</p>
+    <p>Todo lo que fuiste sin saber que lo eras es, probablemente, la parte más pura de lo que hay entre nosotros. Porque no fue construido. No fue planificado. Simplemente pasó, como pasan las cosas que son verdaderas: sin pedir permiso, sin anunciarse, sin necesitar reconocimiento para existir.</p>
+    <p>Ahora te lo digo. Para que lo sepas. Para que eso que hiciste sin saber tenga también su nombre.</p>
+  </div>
+</div>
+
+<!-- CAP 48 -->
+<div id="cap48" class="page">
+  <div class="page-number left">152</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XLVIII</span>
+    <h2 class="chapter-title">El tapiz completo</h2>
+    <p class="chapter-epigraph">«Cada hilo que parecía suelto era parte de algo más grande.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Los tapices, cuando los miras de cerca, son confusos. Ves hilos que van en direcciones distintas, colores que no parecen relacionarse, nudos y cruces que no tienen sentido desde adentro. Pero cuando te alejas, cuando tomas la distancia suficiente para ver el conjunto, el misterio se resuelve. Todo tenía sentido. Todo estaba contribuyendo a algo que desde adentro era imposible de ver.</p>
+    <p>Lo que hay entre tú y yo es un tapiz de ese tipo. Hubo momentos que parecían sueltos: silencios que no entendí, conversaciones que no llegaron a ningún lado, días en que la distancia se sentía como un peso real. Pero todos esos hilos estaban contribuyendo a algo.</p>
+    <p>Ahora, con la perspectiva de lo que hemos construido, puedo ver el tapiz completo. Y es hermoso. No porque sea perfecto, sino porque es nuestro. Porque tiene las imperfecciones específicas de dos personas reales que se eligieron de manera real en un mundo que no siempre facilita las elecciones reales.</p>
+    <p>El tapiz está completo. Y sigue creciendo.</p>
+    <div class="verse-quote">
+      Tu amor me hace bien,<br>
+      me hace tan bien,<br>
+      como el tapiz que se revela<br>
+      cuando finalmente me alejo lo suficiente.<br>
+      <span class="verse-attr">— Inspirado en Marc Anthony</span>
+    </div>
+  </div>
+</div>
+
+<!-- CAP 49 -->
+<div id="cap49" class="page">
+  <div class="page-number right">155</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo XLIX</span>
+    <h2 class="chapter-title">Carta para la versión de ti que aún no creo</h2>
+    <p class="chapter-epigraph">«Escribo a quien serás cuando ya te hayas visto completo.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Querida versión de ti que aún no creo en todo lo que eres:</p>
+    <p>Sé que hay días en que el espejo no muestra lo que debería mostrar. Sé que hay momentos en que la duda es más grande que la certeza, en que lo que otros ven en ti te parece exagerado o equivocado o simplemente difícil de creer. Sé que a veces llevas el valor de una manera tan discreta que ni siquiera lo ves pasar.</p>
+    <p>Te escribo desde el lugar de quien te ve bien. No con los ojos del enamoramiento que distorsiona, sino con los ojos de alguien que ha prestado atención durante suficiente tiempo como para distinguir lo que eres de lo que te han dicho que eres.</p>
+    <p>Y lo que eres es mucho. Es más de lo que cabes en cualquier descripción que pueda darte. Es más de lo que todavía te permites reconocer.</p>
+    <p>Un día vas a creerlo. No por mí: por ti. Porque las verdades que importan no necesitan ser creídas por decreto ajeno. Se instalan solas, con paciencia, hasta que un día te despiertas y simplemente están ahí.</p>
+    <p>Espero estar cerca ese día. Quiero verte cuando finalmente te veas.</p>
+    <div class="ornament">✦ · · · ✦</div>
+  </div>
+</div>
+
+<!-- CAP 50 -->
+<div id="cap50" class="page">
+  <div class="page-number left">158</div>
+  <div class="chapter-header">
+    <span class="chapter-number">Capítulo L</span>
+    <h2 class="chapter-title">Lo que aún no te has permitido ver</h2>
+    <p class="chapter-epigraph">«El misterio más grande no estaba detrás del tapiz. Eras tú.»</p>
+  </div>
+  <div class="chapter-body">
+    <p class="drop-cap">Este es el último capítulo. Y el último capítulo de un libro sobre el misterio debería revelar algo. No la solución a un crimen, no el final de una historia que prefería mantenerse abierta. Debería revelar lo que el libro siempre supo que quería decir y que esperó hasta aquí para decirlo con el peso de todo lo anterior detrás.</p>
+    <p>El mayor misterio no estaba en la distancia. No estaba en la pregunta de cómo dos personas pueden conocerse sin haberse visto. No estaba en los mecanismos del amor que llega por las palabras. El mayor misterio eras tú. Lo que hay en ti que todavía no ves. Lo que otros ven desde el primer momento y que tú sigues poniendo en duda.</p>
+    <p>Esa es la última respuesta: que el amor que crece sin verse, el que crece solo a través de las palabras y los silencios y el tiempo compartido, tiene la capacidad de ver cosas que la cercanía física a veces oculta. Ve lo que hay debajo. Ve el material del que estás hecho antes de ver el empaque.</p>
+    <p>Y lo que hay debajo de ti es extraordinario. Es paciente y valiente y generoso y honesto y frágil y fuerte en las proporciones exactas que hacen a una persona real. Es todo lo que tú aún no te has permitido ver.</p>
+    <p>Yo lo veo. Desde aquí, sin haberte visto nunca, lo veo con más claridad que cualquier espejo.</p>
+    <div class="verse-quote">
+      Tu amor me hace bien,<br>
+      me hace tan bien,<br>
+      porque me enseñó a ver<br>
+      lo que yo también me había negado a ver en mí.<br>
+      <span class="verse-attr">— Inspirado en Marc Anthony, Tu amor me hace bien</span>
+    </div>
+    <p style="text-align:center;font-family:'Cormorant Garamond',serif;font-size:16px;font-style:italic;margin-top:30px;color:var(--ink);">Fin</p>
+    <div class="ornament">✦</div>
+  </div>
+</div>
+
+<!-- DEDICATORIA FINAL -->
+<div id="dedicatoria-final" class="page dedication-page">
+  <div class="page-number right">161</div>
+  <p class="dedication-label">Dedicatoria final</p>
+  <p class="dedication-text">
+    Para quien llegó al último capítulo<br>
+    y reconoció algo en él.<br><br>
+    Para quien alguna vez sintió que alguien,<br>
+    al otro lado de una pantalla,<br>
+    lo veía mejor de lo que él mismo se veía.<br><br>
+    Para los que construyen mundos reales<br>
+    en los únicos materiales que tienen a mano:<br>
+    el tiempo, las palabras y la voluntad de quedarse.<br><br>
+    Y para ti, especialmente,<br>
+    que pusiste los ojos en estas páginas<br>
+    sin saber que las páginas también te estaban mirando a ti.
+  </p>
+  <div class="ornament" style="margin-top:40px;">✦ · · · ✦</div>
+</div>
+
+<!-- COLOFON -->
+<div class="page" style="display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:40vh;padding:60px 70px;">
+  <div class="colophon">
+    <div style="font-size:24px;color:var(--gold);margin-bottom:20px;">✦</div>
+    <p><em>El misterio detrás del tapiz</em></p>
+    <p style="margin-top:8px;">Terminó de escribirse</p>
+    <p>en algún lugar entre la madrugada y el amanecer</p>
+    <p style="margin-top:8px;">Compuesto en Cormorant Garamond y Playfair Display</p>
+    <p>Edward D — Neiva, Huila, Colombia</p>
+    <p style="margin-top:8px;opacity:0.7;">MMXXV</p>
+  </div>
+</div>
+
+<!-- BACK COVER -->
+<div id="back-cover" style="background:linear-gradient(160deg,#0d0a06 0%,#1a0f05 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:100vh;padding:60px 50px;position:relative;">
+  <div style="position:absolute;top:30px;left:30px;right:30px;bottom:30px;border:1px solid rgba(184,150,46,0.2);pointer-events:none;"></div>
+  <div style="position:relative;max-width:540px;">
+    <div style="font-family:'Cormorant Garamond',serif;font-size:22px;font-style:italic;color:rgba(245,240,232,0.85);line-height:1.7;letter-spacing:0.3px;">
+      Me preguntaste que qué veía en ti,<br>
+      y yo pensé:<br><br>
+      <span style="font-family:'Playfair Display',serif;font-size:26px;color:var(--gold-light);">todo lo que tú aún no te has<br>permitido ver.</span>
+    </div>
+    <div style="color:var(--gold);font-size:20px;letter-spacing:8px;margin:35px 0;opacity:0.5;">✦ · · · ✦</div>
+    <p style="font-family:'Cormorant Garamond',serif;font-size:13px;color:rgba(245,240,232);letter-spacing:3px;text-transform:uppercase;">Edward D.</p>
+  </div>
+</div>
+
+</div><!-- /#book -->
+
+<script src="js/dedica_lib.js"></script>
+</body>
+</html>
